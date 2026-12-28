@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RCtoC — Realty Contract to Close</title>
+    <meta
+      name="description"
+      content="RCtoC turns a signed real estate contract into a reviewed deadline timeline, checklist, and private file your team can work from — from contract to keys."
+    />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <script src="assets/config.js" defer></script>
+    <script src="main.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="RCtoC home">
+          <svg class="brand-mark" viewBox="0 0 48 40" aria-hidden="true" focusable="false">
+            <path d="M4 22 24 5l20 17" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M9 21v14h30V21" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".55" />
+            <rect x="17" y="21" width="5" height="5" rx="1" fill="#22c9c4" />
+            <rect x="26" y="21" width="5" height="5" rx="1" fill="#22c9c4" />
+            <rect x="17" y="29" width="5" height="5" rx="1" fill="#22c9c4" />
+            <rect x="26" y="29" width="5" height="5" rx="1" fill="#22c9c4" />
+          </svg>
+          <span class="brand-text">RC<span class="brand-accent">to</span>C</span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="sr-only">Open menu</span>
+          <svg class="icon-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg>
+          <svg class="icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg>
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="Main">
+          <div class="nav-links">
+            <a href="#features">Features</a>
+            <a href="#how-it-works">How it works</a>
+            <a href="#team">Team</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#faq">FAQ</a>
+          </div>
+          <div class="nav-actions">
+            <a class="nav-signin" href="https://app.rctoc.com/sign-in" data-app-path="/sign-in">Sign in</a>
+            <a class="btn btn-primary btn-sm" href="https://app.rctoc.com/sign-up" data-app-path="/sign-up">Start free trial</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- HERO -->
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy reveal">
+            <p class="hero-pill">
+              <span class="pill-dot" aria-hidden="true"></span>
+              The transaction coordination workspace for real estate teams
+            </p>
+            <h1 class="hero-title">From contract to keys.</h1>
+            <p class="hero-tagline">Every action. Every vendor. Every deadline. <span>One place.</span></p>
+            <p class="hero-lede">
+              RCtoC turns a signed contract into a reviewed deadline timeline, a checklist, and a private file your
+              whole team can work from — from intake to closing day.
+            </p>
+            <div class="hero-cta">
+              <a class="btn btn-primary btn-lg" href="https://app.rctoc.com/sign-up" data-app-path="/sign-up">
+                Start your 14-day free trial
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              </a>
+              <a class="btn btn-ghost-light btn-lg" href="#how-it-works">See how it works</a>
+            </div>
+            <p class="hero-note">$49/month after the trial · One plan for your team · Texas TREC rules built in</p>
+          </div>
+
+          <figure class="hero-figure reveal">
+            <div class="hero-frame">
+              <img
+                src="assets/img/hero.webp"
+                width="1000"
+                height="442"
+                alt="Product illustration: a sample RCtoC transaction for 1234 Oak Ridge Lane shows a closing timeline, vendor coordination list, and action items."
+                fetchpriority="high"
+                decoding="async"
+              />
+            </div>
+            <figcaption>Product illustration with sample data — not a live screenshot of the app.</figcaption>
+          </figure>
+
+          <ul class="hero-trust reveal" aria-label="What RCtoC gives you">
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              Texas TREC 20-19 deadline rules
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              Optional AI intake, reviewed by a person
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              Human approval before every send
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              Owner, TC, and Agent roles
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- PROBLEM -->
+      <section class="section problem">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">The gap between signed and closed</p>
+            <h2>A signed contract starts a hundred small deadlines. Chasing them should not be the job.</h2>
+            <p class="section-lede">
+              Most teams juggle the contract, the timeline, vendor contacts, and client updates across spreadsheets,
+              inboxes, and memory. RCtoC puts them in one shared file.
+            </p>
+          </div>
+          <div class="pain-grid">
+            <article class="pain-card reveal">
+              <div class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3" /><path d="M3.5 10h17M8 3v4M16 3v4" /></svg>
+              </div>
+              <h3>Deadlines slip through the cracks.</h3>
+              <p>Earnest money, option periods, financing, survey, walkthrough, closing — each date has its own rule and its own risk.</p>
+              <p class="pain-fix">RCtoC builds the timeline from the contract facts, so due dates and risk states sit in one place.</p>
+            </article>
+            <article class="pain-card reveal">
+              <div class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11" /><path d="M9 20v-6h6v6" /></svg>
+              </div>
+              <h3>Vendors live in ten different threads.</h3>
+              <p>The inspector, lender, title company, and contractor are scattered across email, texts, and sticky notes.</p>
+              <p class="pain-fix">Search local vendors, review the results, and keep the approved ones on the file with their contact details.</p>
+            </article>
+            <article class="pain-card reveal">
+              <div class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 6h16v11H8l-4 3V6Z" /><path d="M8.5 10.5h7M8.5 13.5h4.5" /></svg>
+              </div>
+              <h3>Updates wait on one person to remember.</h3>
+              <p>Clients and agents want to know what is next, and a missed reminder can slow the whole file down.</p>
+              <p class="pain-fix">Rules prepare reminders and updates in an approval queue. A person edits and approves every message before it sends.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOW IT WORKS -->
+      <section class="section section-navy" id="how-it-works">
+        <div class="container">
+          <div class="section-head section-head-light reveal">
+            <p class="eyebrow eyebrow-light">How it works</p>
+            <h2>Three steps from the executed contract to a coordinated closing.</h2>
+          </div>
+          <ol class="steps">
+            <li class="step reveal">
+              <span class="step-number">01</span>
+              <h3>Upload the executed contract</h3>
+              <p>Add the PDF and let optional AI prefill the contract facts. Nothing is saved until you review the values and confirm the dates.</p>
+            </li>
+            <li class="step reveal">
+              <span class="step-number">02</span>
+              <h3>Review the timeline and create the file</h3>
+              <p>RCtoC proposes deadlines from Texas TREC 20-19 rules. Check every date against the contract, edit or add notes, then create the file.</p>
+            </li>
+            <li class="step reveal">
+              <span class="step-number">03</span>
+              <h3>Coordinate to closing day</h3>
+              <p>Track deadlines and tasks, find and approve vendors, and prepare client and team messages. Every message waits for a person to approve it.</p>
+            </li>
+          </ol>
+          <div class="steps-cta reveal">
+            <a class="btn btn-primary" href="https://app.rctoc.com/sign-up" data-app-path="/sign-up">Start your free trial</a>
+            <p>14 days free · $49/month after · Cancel in the billing portal</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURES -->
+      <section class="section" id="features">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Inside the workspace</p>
+            <h2>Everything a transaction needs, in one shared file.</h2>
+            <p class="section-lede">
+              Built for Texas real estate teams: a reviewed deadline timeline, a checklist and tasks, vendor coordination,
+              and an approval-first assistant.
+            </p>
+          </div>
+
+          <article class="feature reveal">
+            <div class="feature-copy">
+              <p class="eyebrow">Deadline timelines</p>
+              <h3>Know what needs attention, before it slips.</h3>
+              <p>
+                RCtoC calculates deadlines from the facts in the executed contract using Texas TREC 20-19 rules —
+                earnest money, option period, financing approval, title commitment, survey, walkthrough, and closing.
+                Every date is reviewed by a person before the file is created.
+              </p>
+              <ul class="feature-list">
+                <li>Overdue, due soon, upcoming, and done states on each deadline.</li>
+                <li>Edit a deadline with a note; every change is logged in the file history.</li>
+                <li>Dashboard highlights closings in the next 7 days, overdue deadlines, and work due or late.</li>
+              </ul>
+            </div>
+            <figure class="feature-figure">
+              <div class="figure-frame">
+                <img
+                  src="assets/img/deadlines.webp"
+                  width="1100"
+                  height="578"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Product illustration: a sample RCtoC file for 1234 Maple Ridge Drive shows milestone dates from contract executed through closing, with items that need attention."
+                />
+              </div>
+              <figcaption>Product illustration with sample data. The app uses a checklist and due states; some concept widgets shown in this artwork are not part of the app.</figcaption>
+            </figure>
+          </article>
+
+          <article class="feature feature--reverse reveal">
+            <div class="feature-copy">
+              <p class="eyebrow">Vendor coordination</p>
+              <h3>Find local vendors. Add them only after you approve.</h3>
+              <p>
+                Search for inspectors, lenders, title companies, contractors, and other services from inside the file.
+                RCtoC turns a web search into a review list — you edit, approve, or dismiss each suggestion, or add a
+                vendor by hand.
+              </p>
+              <ul class="feature-list">
+                <li>Search by vendor type and an optional keyword, such as “bilingual”.</li>
+                <li>Nothing is added automatically. Approved vendors show on the file with phone, email, and website links.</li>
+                <li>Search suggestions are not verified — check licenses, insurance, and contact details yourself.</li>
+              </ul>
+            </div>
+            <figure class="feature-figure">
+              <div class="figure-frame">
+                <img
+                  src="assets/img/vendors.webp"
+                  width="1000"
+                  height="604"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Product illustration: a sample RCtoC vendor coordination page lists an inspector, contractor, plumber, electrician, and roofer with status labels."
+                />
+              </div>
+              <figcaption>Product illustration with sample data — not a live screenshot.</figcaption>
+            </figure>
+          </article>
+
+          <article class="feature reveal">
+            <div class="feature-copy">
+              <p class="eyebrow">Approval-first assistant</p>
+              <h3>Drafts prepared. A person presses send.</h3>
+              <p>
+                Set rules for client reminders and team updates. RCtoC queues the message and prepares the text; you
+                edit it, then approve or reject it. Nothing sends without a person.
+              </p>
+              <ul class="feature-list">
+                <li>Rules for deadlines and closings, by email and SMS, with adjustable timing and a pause switch.</li>
+                <li>Approved email goes through Resend and approved SMS goes through Twilio.</li>
+                <li>Checks run twice a day in your team's timezone (9:00 AM and 1:00 PM), or on demand with Check files now.</li>
+              </ul>
+            </div>
+            <figure class="feature-figure">
+              <div class="figure-frame">
+                <img
+                  src="assets/img/assistant.webp"
+                  width="950"
+                  height="542"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Product illustration: a sample RCtoC assistant screen shows scheduled reminders and message drafts on a laptop."
+                />
+              </div>
+              <figcaption>Product illustration with sample data. The app has no delivery tracking, and nothing sends until a person approves it.</figcaption>
+            </figure>
+          </article>
+
+          <article class="feature feature--reverse reveal">
+            <div class="feature-copy">
+              <p class="eyebrow">Checklist &amp; closing</p>
+              <h3>Walk into closing day with fewer surprises.</h3>
+              <p>
+                Keep the checklist, tasks, and contract documents in the same file as the timeline. Everyone can see
+                what is done, what is next, and what still needs a person.
+              </p>
+              <ul class="feature-list">
+                <li>Checklist and tasks linked to the file, with due dates and status.</li>
+                <li>Contract PDF stored privately, with downloads checked by role and organization.</li>
+                <li>File history and organization activity log record changes made by your team.</li>
+              </ul>
+            </div>
+            <figure class="feature-figure">
+              <div class="figure-frame">
+                <img
+                  src="assets/img/closing.webp"
+                  width="950"
+                  height="612"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Product illustration: a sample RCtoC closing readiness checklist for 1234 Lone Oak Drive shows completed items and two items still due."
+                />
+              </div>
+              <figcaption>Product illustration with sample data. The app does not show a percent-progress tile; use the checklist and due states.</figcaption>
+            </figure>
+          </article>
+        </div>
+      </section>
+
+      <!-- TEAM -->
+      <section class="section section-ice" id="team">
+        <div class="container">
+          <div class="team-grid">
+            <div class="team-intro reveal">
+              <p class="eyebrow">Built for the whole team</p>
+              <h2>Owners, coordinators, and agents — each with the right view.</h2>
+              <p>
+                Sign-in is handled by Clerk. Roles, teams, and permissions live in RCtoC. Every query is scoped to your
+                organization, and role checks run on the server.
+              </p>
+              <p class="team-note">
+                Invite teammates by email with a one-time link that expires in 7 days. The last owner cannot be removed,
+                so your organization always has someone in charge.
+              </p>
+            </div>
+            <div class="role-cards">
+              <article class="role-card reveal">
+                <span class="role-tag">Owner</span>
+                <h3>Runs the workspace</h3>
+                <p>Full access to every file, plus team, billing, and settings. Only an owner can start checkout or open the billing portal.</p>
+              </article>
+              <article class="role-card reveal">
+                <span class="role-tag">Transaction Coordinator</span>
+                <h3>Keeps every file moving</h3>
+                <p>Works every file in the organization, confirms state rules, and runs the assistant or approves messages.</p>
+              </article>
+              <article class="role-card reveal">
+                <span class="role-tag">Agent</span>
+                <h3>Sees their own files</h3>
+                <p>Manages only files they created or were assigned to. Agents can view assistant rules but cannot change them.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRICING -->
+      <section class="section" id="pricing">
+        <div class="container pricing-grid">
+          <div class="pricing-copy reveal">
+            <p class="eyebrow">Simple pricing</p>
+            <h2>One plan. 14 days free. Then $49 a month.</h2>
+            <p>
+              Start with a free trial. Your workspace stays open while the trial is active or the plan is paid. When the
+              trial ends or the plan is not active, the workspace locks and your files stay safe.
+            </p>
+            <div class="pricing-points">
+              <div class="pricing-point">
+                <strong>One trial per organization.</strong>
+                <span>When you subscribe after a trial, billing continues at $49/month.</span>
+              </div>
+              <div class="pricing-point">
+                <strong>One monthly base plan.</strong>
+                <span>No annual plan, coupons, or in-app plan switching. The Stripe billing portal handles card updates and cancellation.</span>
+              </div>
+              <div class="pricing-point">
+                <strong>The owner stays in control.</strong>
+                <span>Other members see plan status. Settings and the locked screen stay open so the owner can fix billing.</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="price-card reveal" aria-label="RCtoC base plan">
+            <p class="price-kicker">RCtoC base plan</p>
+            <div class="price-row">
+              <span class="price-amount">$49</span>
+              <span class="price-period">/ month</span>
+            </div>
+            <p class="price-sub">after a 14-day free trial</p>
+            <a class="btn btn-primary btn-lg btn-block" href="https://app.rctoc.com/sign-up" data-app-path="/sign-up">Start your free trial</a>
+            <a class="price-signin" href="https://app.rctoc.com/sign-in" data-app-path="/sign-in">Already have a workspace? Sign in</a>
+            <ul class="price-list">
+              <li>Deadline timelines, checklist, and tasks for every file</li>
+              <li>Private contract PDF storage and file history</li>
+              <li>Owner, TC, and Agent roles with team invites</li>
+              <li>Optional AI contract extraction and message drafts</li>
+              <li>Approval-first assistant with email and SMS</li>
+              <li>Vendor search and vendor list on each file</li>
+              <li>Secure checkout and billing portal by Stripe</li>
+            </ul>
+            <p class="price-fine">
+              Payments are handled by Stripe. Card details never touch RCtoC. The Never Miss Sales add-on is planned for
+              later and is not available yet.
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section section-ice" id="faq">
+        <div class="container faq-grid">
+          <div class="faq-intro reveal">
+            <p class="eyebrow">Questions</p>
+            <h2>What to know before you start.</h2>
+            <p>
+              RCtoC is a planning and coordination aid for Texas real estate teams. It does not give legal advice, and a
+              person reviews every date, draft, and vendor before it is used.
+            </p>
+          </div>
+          <div class="faq-list reveal">
+            <details>
+              <summary>Is RCtoC legal advice?</summary>
+              <p>
+                No. RCtoC calculates planning timelines from Texas TREC 20-19 rules. Every date is an aid only — check it
+                against the executed contract before you rely on it. Only Texas rules are reviewed in this release.
+              </p>
+            </details>
+            <details>
+              <summary>Does AI create the file for me?</summary>
+              <p>
+                No. AI extraction is optional. It can prefill contract facts from the PDF, and a person reviews and edits
+                every value. Client name, contact, and side are never auto-filled. Without an AI provider key, intake
+                works by hand.
+              </p>
+            </details>
+            <details>
+              <summary>Will RCtoC send messages without me?</summary>
+              <p>
+                No. Rules only add drafts to an approval queue. A person edits and approves each message before it
+                sends. Scheduled runs never send by themselves, and delivery tracking is not built.
+              </p>
+            </details>
+            <details>
+              <summary>Where do vendor suggestions come from?</summary>
+              <p>
+                Search sends the property address and optional keyword to Tavily and returns web snippets. A person
+                approves each suggestion or adds a vendor by hand. Suggestions are not verified — check licenses,
+                insurance, and contact details before you rely on one.
+              </p>
+            </details>
+            <details>
+              <summary>Who can see my files?</summary>
+              <p>
+                Every query is scoped to your organization. Owners and TCs can access organization files; agents can
+                access only files they created or were assigned to. Contract PDFs are stored privately and downloaded
+                through a route that checks your role.
+              </p>
+            </details>
+            <details>
+              <summary>What happens when billing stops?</summary>
+              <p>
+                When billing is enabled and the trial ends or the plan is canceled, past due, or unpaid, workspace pages
+                lock. Your data is kept. Settings and the locked screen stay open so the owner can start or fix billing.
+              </p>
+            </details>
+            <details>
+              <summary>How do I cancel or change my card?</summary>
+              <p>
+                The owner opens Settings → Plan and billing and selects Manage billing. Stripe's billing portal handles
+                card updates and cancellation. The workspace locks when the subscription ends.
+              </p>
+            </details>
+            <details>
+              <summary>Do you support other states?</summary>
+              <p>
+                Texas only in this release. Each new state needs its contract form and deadline rules reviewed before it
+                is added.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- FINAL CTA -->
+      <section class="cta-band">
+        <div class="container cta-inner reveal">
+          <p class="eyebrow eyebrow-light">Ready when you are</p>
+          <h2>From contract to keys.</h2>
+          <p>Put every deadline, vendor, and approval in one place. Start with 14 days free.</p>
+          <div class="hero-cta hero-cta-center">
+            <a class="btn btn-primary btn-lg" href="https://app.rctoc.com/sign-up" data-app-path="/sign-up">
+              Start your free trial
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </a>
+            <a class="btn btn-ghost-light btn-lg" href="https://app.rctoc.com/sign-in" data-app-path="/sign-in">Sign in</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#top" aria-label="RCtoC home">
+            <svg class="brand-mark" viewBox="0 0 48 40" aria-hidden="true" focusable="false">
+              <path d="M4 22 24 5l20 17" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M9 21v14h30V21" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".55" />
+              <rect x="17" y="21" width="5" height="5" rx="1" fill="#22c9c4" />
+              <rect x="26" y="21" width="5" height="5" rx="1" fill="#22c9c4" />
+              <rect x="17" y="29" width="5" height="5" rx="1" fill="#22c9c4" />
+              <rect x="26" y="29" width="5" height="5" rx="1" fill="#22c9c4" />
+            </svg>
+            <span class="brand-text">RC<span class="brand-accent">to</span>C</span>
+          </a>
+          <p>Realty Contract to Close. One workspace for Texas real estate teams, from signed contract to closing day.</p>
+        </div>
+        <nav class="footer-col" aria-label="Product">
+          <h3>Product</h3>
+          <a href="#features">Features</a>
+          <a href="#how-it-works">How it works</a>
+          <a href="#team">Team &amp; roles</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <nav class="footer-col" aria-label="Account">
+          <h3>Account</h3>
+          <a href="https://app.rctoc.com/sign-in" data-app-path="/sign-in">Sign in</a>
+          <a href="https://app.rctoc.com/sign-up" data-app-path="/sign-up">Start free trial</a>
+          <a href="https://app.rctoc.com/privacy" data-app-path="/privacy">Privacy policy</a>
+          <a href="https://app.rctoc.com/terms" data-app-path="/terms">Terms of service</a>
+        </nav>
+      </div>
+      <div class="container footer-bottom">
+        <p>© 2026 RCtoC. All rights reserved.</p>
+        <p>Product illustrations use sample data and are not screenshots. RCtoC is a planning aid, not legal advice.</p>
+      </div>
+    </footer>
+  </body>
+</html>
