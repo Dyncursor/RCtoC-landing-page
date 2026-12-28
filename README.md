@@ -23,19 +23,27 @@ HTML fallbacks use the same URL.
 ## Files
 
 - `index.html` — page content and sections
-- `styles.css` — layout, colors, responsive rules (Manrope font is self-hosted)
-- `main.js` — mobile menu, header scroll state, reveal animation, app links
+- `styles.css` — layout, colors, responsive rules
+- `main.js` — mobile menu and app links
 - `assets/config.js` — app origin for all account and legal links
 - `assets/img/` — cropped WebP illustrations exported from the owner's graphics set
 - `assets/fonts/manrope-latin.woff2` — Manrope variable font (SIL Open Font License)
+- `assets/fonts/newsreader-latin.woff2` — Newsreader variable font for headings (SIL Open Font License)
 - `GRAPHICS.md` — review notes and placement plan for the owner's graphics set
+
+## Design notes
+
+The page is set like a short document or closing binder: warm paper background,
+ink navy text, brass rules, a serif display face for headlines, and clean sans type
+for body copy. Sections use plain rules, tables, and framed plates instead of
+rounded cards, gradients, or glowing effects. Headlines and calls to action are live
+HTML; each illustration has a visible caption that says it is a concept with sample
+data.
 
 ## Graphics used
 
 All images are cropped from the `RCtoC-Web-Graphics` source set (which stays out of
-the repository) and exported at 1000–1100 px wide to keep the commits small. Each
-illustration keeps a visible caption that says it is a product illustration with
-sample data.
+the repository) and exported at 950–1100 px wide to keep the commits small.
 
 | Site image | Source file | Notes |
 | --- | --- | --- |
@@ -51,8 +59,9 @@ does not have or need photo-rights checks.
 
 ## Before launch
 
-1. Choose the final brand mark and palette (the page follows the graphics set's navy
-   and teal "RCToC" look; the app still uses its placeholder "RC" mark and gold).
+1. Choose the final brand mark and palette (the page uses a navy, paper, and brass
+   look with a line-drawn house mark; the app still uses its placeholder "RC" mark
+   and gold accents).
 2. Set `appUrl` in `assets/config.js` after the app is deployed, and confirm the legal
    pages at `/privacy` and `/terms` have counsel-reviewed text.
 3. Re-export the images at about 1600 px wide when binaries can be committed outside
